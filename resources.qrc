@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/icons/ruler-line.svg</file>
+        <file>assets/icons/contrast-line.svg</file>
+        <file>assets/icons/zoom-in-line.svg</file>
+		<file>assets/icons/folder-open-line.svg</file>
+		<file>assets/icons/palette-fill.svg</file>
+		<file>assets/icons/box-3-line.svg</file>
+		
+        <file>assets/shaders/fullscreen.vert</file>
+        <file>assets/shaders/raymarching.frag</file>
+    </qresource>
+</RCC>
