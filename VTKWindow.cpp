@@ -814,10 +814,10 @@ void VTKWindow::loadVolume(vtkSmartPointer<vtkImageData> imageData) {
         // Volume property (color + opacity)
         vtkSmartPointer<vtkVolumeProperty> volumeProperty =
             vtkSmartPointer<vtkVolumeProperty>::New();
-        volumeProperty->ShadeOn();
+        // volumeProperty->ShadeOn();
         volumeProperty->SetInterpolationTypeToLinear();
-        volumeProperty->SetAmbient(0.2);           // ambient light
-        volumeProperty->SetDiffuse(0.7);           // diffuse reflection
+        // volumeProperty->SetAmbient(0.2);           // ambient light
+        // volumeProperty->SetDiffuse(0.5);           // diffuse reflection
         volumeProperty->SetSpecular(0.3);          // specular highlights
 
 
